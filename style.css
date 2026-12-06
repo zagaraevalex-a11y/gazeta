@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 50px 0;
+}
+
+.main {
+    font-family: 'StratosSkyeng', sans-serif;
+    background-color: #D6D3CA;
+    width: 1200px;
+    padding: 40px 53px;
+    margin: 0 auto;
+    box-shadow: 1px 1px 5px 1px grey;
+}
+
+.header {
+    margin-bottom: 42px;
+    border-top: 4px solid black;
+    border-bottom: 4px solid black;
+    text-align: right;
+}
+
+.header-date {
+    text-align: right;
+    font-size: 36px;
+    margin-top: 15px;
+}
+
+.header-title {
+    font-size: 96px;
+    font-style: italic;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.content {
+    padding: 55px 51px 30px;
+    border: 4px solid black;
+    margin-bottom: 37px;
+}
+
+.content-title {
+  width: 1090px;
+  margin: 0 auto;
+  font-size: 64px;
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+
+.content-table {
+    vertical-align: top;
+}
+
+.table-row {
+    vertical-align: top;
+}
+
+.table-data {
+    padding-right: 27px;
+}
+
+.table-data-text,
+.table-data-text-last {
+    font-size: 24px;
+}
+
+.table-data-text {
+    margin-bottom: 52px;
+}
+
+img {
+    width: 483px;
+    height: 550px;
+}
+
+.advert-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1090px;
+  box-sizing: border-box; 
+  margin: 0 auto;
+  padding: 6px 0;
+  border-top: 2px solid #000;
+  border-bottom: 2px solid #000;
+  font-size: 36px;
+  font-weight: bold;
+  font-style: italic;
+  white-space: nowrap;
+  letter-spacing: -4px; 
+}
+
+
+.adverts {
+    list-style-type: none;
+    margin-top: 20px;
+}
+
+.advert-item {
+    display: inline-block;
+    vertical-align: top;
+    width: 347px;
+    margin-right: 22px;
+    font-size: 32px;
+}
+
+.advert-item:last-of-type {
+    margin-right: 0;
+}
